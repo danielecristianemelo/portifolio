@@ -122,7 +122,7 @@ Já estão no LinkedIn (manter, só completar a instituição):
 - **Curso de Administração e Recursos Humanos**: Certificado Cursos Online (no LinkedIn aparece como "Administração de Recursos Humanos")
 
 🔴 Acrescentar no LinkedIn:
-- **Curso de Economia**: Educaweb (em andamento)
+- **Curso de Economia**: Educaweb, 10 horas (em andamento)
 - **Curso Auxiliar Administrativo**: Educativa Cursos Profissionalizantes
 - **Curso Auxiliar Administrativo**: Senac
 - **Curso Básico de Informática**: Senac
