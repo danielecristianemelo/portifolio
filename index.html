@@ -78,6 +78,8 @@
     .sistemas { margin-top: 4px; }
     .curso { font-weight: 700; }
     .lista-simples p { margin: 4px 0; }
+    .curso-item { margin-bottom: 8px; }
+    .lista-simples .curso-desc { margin: 0 0 0 16px; color: var(--cinza); }
     .rotulo { font-weight: 700; color: var(--azul); }
     .acoes {
       display: flex;
@@ -113,6 +115,8 @@
       body { font-size: 12px; line-height: 1.4; }
       section { margin-top: 16px; }
       .cargo { margin-bottom: 10px; }
+      .curso-item { margin-bottom: 4px; }
+      .lista-simples p { margin: 2px 0; }
       .foto { width: 110px; height: 110px; }
       h1 { font-size: 2rem; }
       .acoes { display: none; }
@@ -262,7 +266,29 @@
 
     <section class="lista-simples">
       <h2>Cursos complementares</h2>
-      <p><strong class="curso">Curso de Economia:</strong> Educaweb &nbsp;|&nbsp; em andamento</p>
+      <div class="curso-item">
+        <p><strong class="curso">Curso de Economia:</strong> Educaweb &nbsp;|&nbsp; em andamento</p>
+      </div>
+      <div class="curso-item">
+        <p><strong class="curso">Curso Auxiliar Administrativo:</strong> Educativa Cursos Profissionalizantes</p>
+        <p class="curso-desc">Excel, teoria e conceitos da administração, arquivamento e conceitos básicos de RH.</p>
+      </div>
+      <div class="curso-item">
+        <p><strong class="curso">Curso de Administração e Recursos Humanos:</strong> Certificado Cursos Online</p>
+        <p class="curso-desc">Políticas de RH, planejamento estratégico, legislação trabalhista, cálculos (horas, férias, 13º salário, rescisão contratual), tabelas e folha de pagamento.</p>
+      </div>
+      <div class="curso-item">
+        <p><strong class="curso">Curso de Departamento Pessoal:</strong> Certificado Cursos Online</p>
+        <p class="curso-desc">Funções do departamento pessoal, direitos trabalhistas, relações entre empresa e funcionário, relações legislativas e processo de folha de pagamento.</p>
+      </div>
+      <div class="curso-item">
+        <p><strong class="curso">Curso Auxiliar Administrativo:</strong> Senac</p>
+        <p class="curso-desc">Tarefas e rotinas administrativas, preenchimento de fichas e prontuários, digitação de relatórios, entre outros.</p>
+      </div>
+      <div class="curso-item">
+        <p><strong class="curso">Curso Básico de Informática:</strong> Senac</p>
+        <p class="curso-desc">Windows, Excel, Word, PowerPoint e digitação.</p>
+      </div>
     </section>
 
     <section class="lista-simples">

@@ -117,8 +117,15 @@ Atenção: com início em 07/2016 essa vaga também se sobrepõe à Newtec (até
 
 ## 5. Licenças e certificados / Cursos
 
-- 🔴 **Acrescentar:** Curso de Economia: Educaweb (em andamento)
-- ❓ No LinkedIn há **Departamento Pessoal** e **Administração de Recursos Humanos**, que não estão no currículo. Se forem cursos concluídos, posso incluí-los na seção "Cursos complementares" do site (me passe a instituição e o ano).
+Já estão no LinkedIn (manter, só completar a instituição):
+- **Curso de Departamento Pessoal**: Certificado Cursos Online
+- **Curso de Administração e Recursos Humanos**: Certificado Cursos Online (no LinkedIn aparece como "Administração de Recursos Humanos")
+
+🔴 Acrescentar no LinkedIn:
+- **Curso de Economia**: Educaweb (em andamento)
+- **Curso Auxiliar Administrativo**: Educativa Cursos Profissionalizantes
+- **Curso Auxiliar Administrativo**: Senac
+- **Curso Básico de Informática**: Senac
 
 ## 6. Competências
 
